@@ -47,8 +47,6 @@
         align-items: center;
         text-align: center;
         padding: 20px;
-        position: relative;
-        overflow: hidden;
       }
 
       .hero h1 {
@@ -64,11 +62,11 @@
       }
 
       .hero-wallpaper {
-        position: absolute;
+        position: fixed;
         top: 50%;
         left: 50%;
         transform: translate(-50%, -50%);
-        font-size: 25vw;
+        font-size: 18vw;
         font-weight: bold;
         color: #000;
         opacity: 0.06;
@@ -78,9 +76,10 @@
         user-select: none;
       }
 
-      .hero h1,
-      .hero p,
-      .hero .btn {
+      nav,
+      section,
+      .quote,
+      footer {
         position: relative;
         z-index: 1;
       }
@@ -212,7 +211,7 @@
         }
 
         .hero-wallpaper {
-          font-size: 18vw;
+          font-size: 23vw;
         }
 
         .contract-box {
@@ -248,8 +247,9 @@
       </div>
     </nav>
 
+    <div class="hero-wallpaper">HUSTLE</div>
+
     <section class="hero">
-      <div class="hero-wallpaper">HUSTLE</div>
       <h1>HUSTLE<br />WITHOUT LIMITS</h1>
 
       <p>
