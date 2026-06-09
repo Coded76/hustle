@@ -118,7 +118,27 @@
 
       .card {
         border: 2px solid black;
-        padding: 30px;
+        padding: 36px 32px;
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        background: #000;
+        color: #fff;
+      }
+
+      .card:hover p {
+        color: #ccc;
+      }
+
+      .card h3 {
+        font-size: 22px;
+        margin-bottom: 14px;
+      }
+
+      .card p {
+        color: #444;
+        line-height: 1.6;
       }
 
       .quote {
@@ -128,10 +148,30 @@
         padding: 100px 20px;
       }
 
+      .roadmap {
+        max-width: 720px;
+        margin: 0 auto;
+      }
+
       .roadmap-item {
-        border-left: 4px solid black;
-        padding-left: 20px;
-        margin-bottom: 30px;
+        border: 2px solid black;
+        padding: 28px 32px;
+        margin-bottom: 24px;
+        position: relative;
+      }
+
+      .roadmap-item h3 {
+        font-size: 16px;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-bottom: 10px;
+      }
+
+      .roadmap-item p {
+        color: #444;
+        font-size: 16px;
+        line-height: 1.6;
       }
 
       .token {
@@ -277,17 +317,31 @@
       <div class="cards">
         <div class="card">
           <h3>Global</h3>
-          <p>From New York to Lagos to Bali, hustle speaks every language.</p>
+          <p style="margin-bottom: 14px; font-size: 16px; font-weight: bold;">From New York to Lagos to Bali, hustle speaks every language.</p>
+          <p>
+            No matter where you come from, what you do, or what dream you're
+            chasing, the mindset is the same show up, work hard, stay
+            consistent, and keep moving forward.
+          </p>
         </div>
 
         <div class="card">
           <h3>Ambition</h3>
-          <p>Built for people who create, build and keep hustling.</p>
+          <p style="margin-bottom: 14px; font-size: 16px; font-weight: bold;">Built for people who create, build and keep hustling.</p>
+          <p>
+            For founders, freelancers, creators, dreamers, side-hustlers,
+            innovators, and anyone turning ideas into reality one step at a
+            time.
+          </p>
         </div>
 
         <div class="card">
           <h3>Community</h3>
-          <p>Powered by memes, motivation and positive energy of the hustle.</p>
+          <p style="margin-bottom: 14px; font-size: 16px; font-weight: bold;">Powered by memes, motivation and positive energy of the hustle.</p>
+          <p>
+            A daily dose of inspiration, humor, ambition, and community designed
+            to keep you motivated, focused, and ready for whatever comes next.
+          </p>
         </div>
       </div>
     </section>
@@ -300,24 +354,26 @@
     <section id="roadmap">
       <h2>Roadmap</h2>
 
-      <div class="roadmap-item">
-        <h3>Phase 1</h3>
-        <p>Launch $HUSTLE and build the community.</p>
-      </div>
+      <div class="roadmap">
+        <div class="roadmap-item">
+          <h3>Phase 1</h3>
+          <p>Launch $HUSTLE and build the community.</p>
+        </div>
 
-      <div class="roadmap-item">
-        <h3>Phase 2</h3>
-        <p>Global marketing and ambassador growth.</p>
-      </div>
+        <div class="roadmap-item">
+          <h3>Phase 2</h3>
+          <p>Global marketing and ambassador growth.</p>
+        </div>
 
-      <div class="roadmap-item">
-        <h3>Phase 3</h3>
-        <p>Partnerships and ecosystem expansion.</p>
-      </div>
+        <div class="roadmap-item">
+          <h3>Phase 3</h3>
+          <p>Partnerships and ecosystem expansion.</p>
+        </div>
 
-      <div class="roadmap-item">
-        <h3>Phase 4</h3>
-        <p>Become the internet's symbol of the hustling ambition.</p>
+        <div class="roadmap-item">
+          <h3>Phase 4</h3>
+          <p>Become the internet's symbol of the hustling ambition.</p>
+        </div>
       </div>
     </section>
 
