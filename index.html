@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>$HUSTLE - The Currency of Ambition</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        background: #fff;
+        color: #000;
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 10%;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .logo {
+        font-size: 30px;
+        font-weight: bold;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: black;
+        margin-left: 20px;
+        font-weight: bold;
+      }
+
+      .hero {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero h1 {
+        font-size: 100px;
+        line-height: 0.9;
+        margin-bottom: 20px;
+      }
+
+      .hero p {
+        max-width: 700px;
+        font-size: 22px;
+        color: #555;
+      }
+
+      .hero-wallpaper {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 25vw;
+        font-weight: bold;
+        color: #000;
+        opacity: 0.06;
+        white-space: nowrap;
+        pointer-events: none;
+        z-index: 0;
+        user-select: none;
+      }
+
+      .hero h1,
+      .hero p,
+      .hero .btn {
+        position: relative;
+        z-index: 1;
+      }
+
+      .btn {
+        display: inline-block;
+        margin-top: 30px;
+        padding: 16px 40px;
+        border: 2px solid black;
+        color: black;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: black;
+        color: white;
+      }
+
+      section {
+        padding: 100px 10%;
+      }
+
+      h2 {
+        font-size: 60px;
+        margin-bottom: 40px;
+        text-align: center;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+
+      .card {
+        border: 2px solid black;
+        padding: 30px;
+      }
+
+      .quote {
+        text-align: center;
+        font-size: 50px;
+        font-weight: bold;
+        padding: 100px 20px;
+      }
+
+      .roadmap-item {
+        border-left: 4px solid black;
+        padding-left: 20px;
+        margin-bottom: 30px;
+      }
+
+      .token {
+        text-align: center;
+      }
+
+      .token h3 {
+        font-size: 90px;
+        margin-bottom: 20px;
+      }
+
+      .contract-section {
+        text-align: center;
+        padding: 80px 10%;
+      }
+
+      .contract-box {
+        display: inline-flex;
+        align-items: center;
+        gap: 16px;
+        border: 2px solid black;
+        padding: 16px 24px;
+        margin-top: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .contract-label {
+        font-size: 14px;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+
+      .contract-address {
+        font-family: monospace;
+        font-size: 16px;
+        word-break: break-all;
+      }
+
+      .copy-btn {
+        padding: 10px 20px;
+        border: 2px solid black;
+        background: black;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .copy-btn:hover {
+        background: white;
+        color: black;
+      }
+
+      footer {
+        text-align: center;
+        padding: 50px;
+        border-top: 1px solid #ddd;
+      }
+
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 48px;
+        }
+
+        h2 {
+          font-size: 36px;
+        }
+
+        .quote {
+          font-size: 28px;
+        }
+
+        .token h3 {
+          font-size: 52px;
+        }
+
+        .hero-wallpaper {
+          font-size: 18vw;
+        }
+
+        .contract-box {
+          flex-direction: column;
+          width: 100%;
+          max-width: 100%;
+        }
+
+        nav {
+          padding: 20px 6%;
+        }
+
+        nav a {
+          margin-left: 12px;
+          font-size: 14px;
+        }
+
+        .logo {
+          font-size: 24px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <div class="logo">$HUSTLE</div>
+
+      <div>
+        <a href="#task">Task</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#token">Token</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-wallpaper">HUSTLE</div>
+      <h1>HUSTLE<br />WITHOUT LIMITS</h1>
+
+      <p>
+        A motivational meme coin built for dreamers, entrepreneurs, creators,
+        artists, students and hustlers from every culture around the world.
+      </p>
+
+      <a href="#" class="btn">BUY $HUSTLE</a>
+    </section>
+
+    <section class="contract-section">
+      <h2>Contract Address</h2>
+      <div class="contract-box">
+        <span class="contract-label">CA:</span>
+        <span class="contract-address" id="contractAddress"
+          >0x1234567890abcdef1234567890abcdef12345678</span
+        >
+        <button class="copy-btn" onclick="copyContract()">COPY</button>
+      </div>
+    </section>
+
+    <section id="mission">
+      <h2>One World. One Hustle.</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Global</h3>
+          <p>From New York to Lagos to Bali, hustle speaks every language.</p>
+        </div>
+
+        <div class="card">
+          <h3>Ambition</h3>
+          <p>Built for people who create, build and keep hustling.</p>
+        </div>
+
+        <div class="card">
+          <h3>Community</h3>
+          <p>Powered by memes, motivation and positive energy of the hustle.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="quote">
+      "IF YOU'RE STILL CHASING YOUR DREAM,<br />
+      YOU'RE ALREADY ONE OF US."
+    </div>
+
+    <section id="roadmap">
+      <h2>Roadmap</h2>
+
+      <div class="roadmap-item">
+        <h3>Phase 1</h3>
+        <p>Launch $HUSTLE and build the community.</p>
+      </div>
+
+      <div class="roadmap-item">
+        <h3>Phase 2</h3>
+        <p>Global marketing and ambassador growth.</p>
+      </div>
+
+      <div class="roadmap-item">
+        <h3>Phase 3</h3>
+        <p>Partnerships and ecosystem expansion.</p>
+      </div>
+
+      <div class="roadmap-item">
+        <h3>Phase 4</h3>
+        <p>Become the internet's symbol of the hustling ambition.</p>
+      </div>
+    </section>
+
+    <section id="token" class="token">
+      <h3>$HUSTLE</h3>
+
+      <p>The Currency of a Hustler</p>
+
+      <a href="#" class="btn"> HUSTLE WITH US </a>
+    </section>
+
+    <footer>
+      <p><strong>WORK HARD. DREAM BIGGER.</strong></p>
+
+      <br />
+
+      <p>© 2026 $HUSTLE</p>
+    </footer>
+    <script>
+      function copyContract() {
+        const address = document.getElementById("contractAddress").textContent;
+        navigator.clipboard.writeText(address).then(() => {
+          const btn = document.querySelector(".copy-btn");
+          const original = btn.textContent;
+          btn.textContent = "COPIED!";
+          setTimeout(() => {
+            btn.textContent = original;
+          }, 2000);
+        });
+      }
+    </script>
+  </body>
+</html>
